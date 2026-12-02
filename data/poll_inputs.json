@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T18:14:20+00:00",
+ "generated_at": "2026-12-02T09:17:50+00:00",
  "window_days": 45,
  "half_life_days": 14,
  "races": {
   "2026-gov-AZ": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 6.28,
    "n_polls": 6,
    "polls": [
@@ -95,7 +95,7 @@
    ]
   },
   "2026-gov-CA": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 24.07,
    "n_polls": 7,
    "polls": [
@@ -200,7 +200,7 @@
    ]
   },
   "2026-gov-FL": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": -3.68,
    "n_polls": 16,
    "polls": [
@@ -431,9 +431,9 @@
    ]
   },
   "2026-gov-GA": {
-   "as_of": "2026-12-01",
-   "margin": 0.37,
-   "n_polls": 6,
+   "as_of": "2026-12-02",
+   "margin": 0.61,
+   "n_polls": 5,
    "polls": [
     {
      "pollster": "InsiderAdvantage",
@@ -447,7 +447,7 @@
      "margin": 0.03,
      "partisan": "",
      "url": "https://jamesmagazinega.com/2026/11/02/48131/",
-     "weight_share": 0.3339
+     "weight_share": 0.374
     },
     {
      "pollster": "Research Co.",
@@ -461,7 +461,7 @@
      "margin": 1.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election",
-     "weight_share": 0.1829
+     "weight_share": 0.2049
     },
     {
      "pollster": "State Navigate",
@@ -475,7 +475,7 @@
      "margin": 3.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election",
-     "weight_share": 0.1669
+     "weight_share": 0.187
     },
     {
      "pollster": "Echelon Insights",
@@ -489,7 +489,7 @@
      "margin": 1.0,
      "partisan": "",
      "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
-     "weight_share": 0.1184
+     "weight_share": 0.1327
     },
     {
      "pollster": "ActiVote",
@@ -503,26 +503,12 @@
      "margin": -3.0,
      "partisan": "",
      "url": "https://www.activote.net/polls/2026/ga-governor/",
-     "weight_share": 0.0906
-    },
-    {
-     "pollster": "Quantus Insights",
-     "sponsors": "",
-     "start_date": "2026-10-15",
-     "end_date": "2026-10-17",
-     "sample_size": 755,
-     "population": "lv",
-     "dem_pct": 46.6,
-     "rep_pct": 48.2,
-     "margin": -1.6,
-     "partisan": "",
-     "url": "https://quantusinsights.org/polling/f/georgia-two-weeks-out-ossoff-ahead-down-ballot-near-even",
-     "weight_share": 0.1073
+     "weight_share": 0.1015
     }
    ]
   },
   "2026-gov-IL": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 19.72,
    "n_polls": 4,
    "polls": [
@@ -585,7 +571,7 @@
    ]
   },
   "2026-gov-ME": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 9.66,
    "n_polls": 11,
    "polls": [
@@ -746,7 +732,7 @@
    ]
   },
   "2026-gov-MI": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 8.58,
    "n_polls": 16,
    "polls": [
@@ -977,7 +963,7 @@
    ]
   },
   "2026-gov-MN": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 11.69,
    "n_polls": 6,
    "polls": [
@@ -1068,7 +1054,7 @@
    ]
   },
   "2026-gov-NH": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": -5.83,
    "n_polls": 6,
    "polls": [
@@ -1159,7 +1145,7 @@
    ]
   },
   "2026-gov-NM": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 7.0,
    "n_polls": 1,
    "polls": [
@@ -1180,7 +1166,7 @@
    ]
   },
   "2026-gov-NV": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 2.49,
    "n_polls": 3,
    "polls": [
@@ -1229,7 +1215,7 @@
    ]
   },
   "2026-gov-NY": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 12.77,
    "n_polls": 5,
    "polls": [
@@ -1306,7 +1292,7 @@
    ]
   },
   "2026-gov-OH": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 3.89,
    "n_polls": 17,
    "polls": [
@@ -1551,7 +1537,7 @@
    ]
   },
   "2026-gov-PA": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 23.6,
    "n_polls": 3,
    "polls": [
@@ -1600,7 +1586,7 @@
    ]
   },
   "2026-gov-TX": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": -1.82,
    "n_polls": 20,
    "polls": [
@@ -1887,7 +1873,7 @@
    ]
   },
   "2026-gov-WI": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 4.78,
    "n_polls": 3,
    "polls": [
@@ -1936,7 +1922,7 @@
    ]
   },
   "2026-senate-AK": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 1.99,
    "n_polls": 4,
    "polls": [
@@ -1999,9 +1985,9 @@
    ]
   },
   "2026-senate-GA": {
-   "as_of": "2026-12-01",
-   "margin": 8.89,
-   "n_polls": 5,
+   "as_of": "2026-12-02",
+   "margin": 9.19,
+   "n_polls": 4,
    "polls": [
     {
      "pollster": "InsiderAdvantage",
@@ -2015,7 +2001,7 @@
      "margin": 7.0,
      "partisan": "",
      "url": "https://jamesmagazinega.com/2026/11/02/48131/",
-     "weight_share": 0.4008
+     "weight_share": 0.46
     },
     {
      "pollster": "Research Co.",
@@ -2029,7 +2015,7 @@
      "margin": 10.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Georgia",
-     "weight_share": 0.2195
+     "weight_share": 0.252
     },
     {
      "pollster": "Echelon Insights",
@@ -2043,7 +2029,7 @@
      "margin": 15.0,
      "partisan": "",
      "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
-     "weight_share": 0.1422
+     "weight_share": 0.1632
     },
     {
      "pollster": "ActiVote",
@@ -2057,26 +2043,12 @@
      "margin": 8.0,
      "partisan": "",
      "url": "https://www.activote.net/polls/2026/ga-u-s-senate/",
-     "weight_share": 0.1087
-    },
-    {
-     "pollster": "Quantus Insights",
-     "sponsors": "",
-     "start_date": "2026-10-15",
-     "end_date": "2026-10-17",
-     "sample_size": 755,
-     "population": "lv",
-     "dem_pct": 51.8,
-     "rep_pct": 44.9,
-     "margin": 6.9,
-     "partisan": "",
-     "url": "https://quantusinsights.org/polling/f/georgia-two-weeks-out-ossoff-ahead-down-ballot-near-even",
-     "weight_share": 0.1288
+     "weight_share": 0.1248
     }
    ]
   },
   "2026-senate-IA": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 0.2,
    "n_polls": 9,
    "polls": [
@@ -2209,7 +2181,7 @@
    ]
   },
   "2026-senate-KS": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 4.47,
    "n_polls": 8,
    "polls": [
@@ -2328,7 +2300,7 @@
    ]
   },
   "2026-senate-ME": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 4.24,
    "n_polls": 13,
    "polls": [
@@ -2517,7 +2489,7 @@
    ]
   },
   "2026-senate-MI": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 5.08,
    "n_polls": 20,
    "polls": [
@@ -2804,7 +2776,7 @@
    ]
   },
   "2026-senate-MN": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 5.64,
    "n_polls": 8,
    "polls": [
@@ -2923,7 +2895,7 @@
    ]
   },
   "2026-senate-NC": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 11.04,
    "n_polls": 8,
    "polls": [
@@ -3042,7 +3014,7 @@
    ]
   },
   "2026-senate-NH": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 8.17,
    "n_polls": 6,
    "polls": [
@@ -3133,7 +3105,7 @@
    ]
   },
   "2026-senate-OH": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 2.55,
    "n_polls": 20,
    "polls": [
@@ -3420,7 +3392,7 @@
    ]
   },
   "2026-senate-SC": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": -1.12,
    "n_polls": 10,
    "polls": [
@@ -3567,7 +3539,7 @@
    ]
   },
   "2026-senate-TX": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "margin": 3.47,
    "n_polls": 23,
    "polls": [
