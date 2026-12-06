@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T19:26:46+00:00",
+ "generated_at": "2026-12-06T12:14:19+00:00",
  "window_days": 45,
  "half_life_days": 14,
  "races": {
   "2026-gov-AZ": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 6.31,
    "n_polls": 5,
    "polls": [
@@ -81,7 +81,7 @@
    ]
   },
   "2026-gov-CA": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 24.68,
    "n_polls": 5,
    "polls": [
@@ -158,7 +158,7 @@
    ]
   },
   "2026-gov-FL": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": -3.49,
    "n_polls": 13,
    "polls": [
@@ -347,7 +347,7 @@
    ]
   },
   "2026-gov-GA": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 1.01,
    "n_polls": 4,
    "polls": [
@@ -410,7 +410,7 @@
    ]
   },
   "2026-gov-IL": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 19.72,
    "n_polls": 4,
    "polls": [
@@ -473,7 +473,7 @@
    ]
   },
   "2026-gov-ME": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 9.64,
    "n_polls": 10,
    "polls": [
@@ -620,7 +620,7 @@
    ]
   },
   "2026-gov-MI": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 8.5,
    "n_polls": 14,
    "polls": [
@@ -823,7 +823,7 @@
    ]
   },
   "2026-gov-MN": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 11.69,
    "n_polls": 6,
    "polls": [
@@ -914,7 +914,7 @@
    ]
   },
   "2026-gov-NH": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": -5.4,
    "n_polls": 4,
    "polls": [
@@ -977,7 +977,7 @@
    ]
   },
   "2026-gov-NM": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 7.0,
    "n_polls": 1,
    "polls": [
@@ -998,7 +998,7 @@
    ]
   },
   "2026-gov-NV": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 2.49,
    "n_polls": 3,
    "polls": [
@@ -1047,7 +1047,7 @@
    ]
   },
   "2026-gov-NY": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 12.44,
    "n_polls": 4,
    "polls": [
@@ -1110,7 +1110,7 @@
    ]
   },
   "2026-gov-OH": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 4.18,
    "n_polls": 13,
    "polls": [
@@ -1299,9 +1299,9 @@
    ]
   },
   "2026-gov-PA": {
-   "as_of": "2026-12-05",
-   "margin": 24.29,
-   "n_polls": 2,
+   "as_of": "2026-12-06",
+   "margin": 25.0,
+   "n_polls": 1,
    "polls": [
     {
      "pollster": "Research Co.",
@@ -1315,28 +1315,14 @@
      "margin": 25.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Pennsylvania_gubernatorial_election",
-     "weight_share": 0.6465
-    },
-    {
-     "pollster": "ActiVote",
-     "sponsors": "",
-     "start_date": "2026-10-01",
-     "end_date": "2026-10-21",
-     "sample_size": 400,
-     "population": "lv",
-     "dem_pct": 61.5,
-     "rep_pct": 38.5,
-     "margin": 23.0,
-     "partisan": "",
-     "url": "https://www.activote.net/polls/2026/pa-governor/2026-10-21/",
-     "weight_share": 0.3535
+     "weight_share": 1.0
     }
    ]
   },
   "2026-gov-TX": {
-   "as_of": "2026-12-05",
-   "margin": -1.59,
-   "n_polls": 15,
+   "as_of": "2026-12-06",
+   "margin": -1.46,
+   "n_polls": 13,
    "polls": [
     {
      "pollster": "Research Co.",
@@ -1350,7 +1336,7 @@
      "margin": -2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.06
+     "weight_share": 0.0652
     },
     {
      "pollster": "AtlasIntel",
@@ -1364,7 +1350,7 @@
      "margin": 1.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.1042
+     "weight_share": 0.1133
     },
     {
      "pollster": "The New York Times/Siena University",
@@ -1378,7 +1364,7 @@
      "margin": 1.0,
      "partisan": "",
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-tx-poll-toplines.html",
-     "weight_share": 0.0938
+     "weight_share": 0.102
     },
     {
      "pollster": "HarrisX",
@@ -1392,7 +1378,7 @@
      "margin": -5.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.0609
+     "weight_share": 0.0662
     },
     {
      "pollster": "Emerson College",
@@ -1406,7 +1392,7 @@
      "margin": -1.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.0602
+     "weight_share": 0.0654
     },
     {
      "pollster": "Kreate Strategies",
@@ -1420,7 +1406,7 @@
      "margin": -2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.0731
+     "weight_share": 0.0795
     },
     {
      "pollster": "YouGov",
@@ -1434,7 +1420,7 @@
      "margin": -1.0,
      "partisan": "",
      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_tx_20261026_lv.pdf",
-     "weight_share": 0.0898
+     "weight_share": 0.0977
     },
     {
      "pollster": "ActiVote",
@@ -1448,7 +1434,7 @@
      "margin": -4.2,
      "partisan": "",
      "url": "https://www.activote.net/polls/2026/tx-governor/",
-     "weight_share": 0.0464
+     "weight_share": 0.0504
     },
     {
      "pollster": "Quantus Insights",
@@ -1462,7 +1448,7 @@
      "margin": -5.3,
      "partisan": "",
      "url": "https://quantusinsights.org/polling/f/texas-survey-paxton-up-one-abbott-ahead-by-five",
-     "weight_share": 0.0771
+     "weight_share": 0.0839
     },
     {
      "pollster": "CNN/SSRS",
@@ -1476,7 +1462,7 @@
      "margin": -2.0,
      "partisan": "",
      "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-     "weight_share": 0.0638
+     "weight_share": 0.0694
     },
     {
      "pollster": "YouGov Blue",
@@ -1490,7 +1476,7 @@
      "margin": 3.0,
      "partisan": "DEM",
      "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.0632
+     "weight_share": 0.0688
     },
     {
      "pollster": "Data for Progress",
@@ -1504,7 +1490,7 @@
      "margin": -1.0,
      "partisan": "DEM",
      "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.0533
+     "weight_share": 0.058
     },
     {
      "pollster": "Texas Southern University Barbara Jordan Public Policy Research and Survey Center",
@@ -1518,40 +1504,12 @@
      "margin": -3.0,
      "partisan": "",
      "url": "https://www.jordanresearchcenter.org/publications/tsuoct2026-txelections-statewide2026",
-     "weight_share": 0.0737
-    },
-    {
-     "pollster": "YouGov",
-     "sponsors": "N+ Univision",
-     "start_date": "2026-10-13",
-     "end_date": "2026-10-21",
-     "sample_size": 1000,
-     "population": "rv",
-     "dem_pct": 46.0,
-     "rep_pct": 48.0,
-     "margin": -2.0,
-     "partisan": "",
-     "url": "https://www.univision.com/noticias/politica/poll-univision-texas-latinos",
-     "weight_share": 0.0494
-    },
-    {
-     "pollster": "ActiVote",
-     "sponsors": "",
-     "start_date": "2026-10-17",
-     "end_date": "2026-10-21",
-     "sample_size": 400,
-     "population": "lv",
-     "dem_pct": 47.5,
-     "rep_pct": 52.5,
-     "margin": -5.0,
-     "partisan": "",
-     "url": "https://www.activote.net/polls/2026/tx-governor/",
-     "weight_share": 0.0312
+     "weight_share": 0.0801
     }
    ]
   },
   "2026-gov-WI": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 4.78,
    "n_polls": 3,
    "polls": [
@@ -1600,7 +1558,7 @@
    ]
   },
   "2026-senate-AK": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 1.99,
    "n_polls": 4,
    "polls": [
@@ -1663,7 +1621,7 @@
    ]
   },
   "2026-senate-GA": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 9.36,
    "n_polls": 3,
    "polls": [
@@ -1712,7 +1670,7 @@
    ]
   },
   "2026-senate-IA": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 0.44,
    "n_polls": 8,
    "polls": [
@@ -1831,7 +1789,7 @@
    ]
   },
   "2026-senate-KS": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 4.47,
    "n_polls": 8,
    "polls": [
@@ -1950,7 +1908,7 @@
    ]
   },
   "2026-senate-ME": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 4.53,
    "n_polls": 12,
    "polls": [
@@ -2125,7 +2083,7 @@
    ]
   },
   "2026-senate-MI": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 5.25,
    "n_polls": 18,
    "polls": [
@@ -2384,9 +2342,9 @@
    ]
   },
   "2026-senate-MN": {
-   "as_of": "2026-12-05",
-   "margin": 5.64,
-   "n_polls": 8,
+   "as_of": "2026-12-06",
+   "margin": 5.91,
+   "n_polls": 7,
    "polls": [
     {
      "pollster": "AtlasIntel",
@@ -2400,7 +2358,7 @@
      "margin": 2.0,
      "partisan": "",
      "url": "https://pollstergraph.com/poll/exclusive-atlas-us-mn-20261101-senate",
-     "weight_share": 0.1831
+     "weight_share": 0.2021
     },
     {
      "pollster": "Survey 160",
@@ -2414,7 +2372,7 @@
      "margin": 9.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota",
-     "weight_share": 0.1746
+     "weight_share": 0.1928
     },
     {
      "pollster": "Research Co.",
@@ -2428,7 +2386,7 @@
      "margin": 5.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota",
-     "weight_share": 0.1003
+     "weight_share": 0.1107
     },
     {
      "pollster": "InsiderAdvantage",
@@ -2442,7 +2400,7 @@
      "margin": 3.0,
      "partisan": "",
      "url": "https://insideradvantage.com/insideradvantage-final-minnesota-senate-survey-flanagan-49-tafoya-46/",
-     "weight_share": 0.1483
+     "weight_share": 0.1637
     },
     {
      "pollster": "KSTP/SurveyUSA",
@@ -2456,7 +2414,7 @@
      "margin": 7.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota",
-     "weight_share": 0.1036
+     "weight_share": 0.1144
     },
     {
      "pollster": "New York Times/Siena University",
@@ -2470,7 +2428,7 @@
      "margin": 14.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota",
-     "weight_share": 0.0963
+     "weight_share": 0.1063
     },
     {
      "pollster": "Victory Insights",
@@ -2484,26 +2442,12 @@
      "margin": 4.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota",
-     "weight_share": 0.0995
-    },
-    {
-     "pollster": "Rasmussen Reports",
-     "sponsors": "",
-     "start_date": "2026-10-20",
-     "end_date": "2026-10-21",
-     "sample_size": 1182,
-     "population": "lv",
-     "dem_pct": 48.0,
-     "rep_pct": 45.0,
-     "margin": 3.0,
-     "partisan": "REP",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota",
-     "weight_share": 0.0943
+     "weight_share": 0.1099
     }
    ]
   },
   "2026-senate-NC": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 10.64,
    "n_polls": 5,
    "polls": [
@@ -2580,7 +2524,7 @@
    ]
   },
   "2026-senate-NH": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 8.52,
    "n_polls": 4,
    "polls": [
@@ -2643,7 +2587,7 @@
    ]
   },
   "2026-senate-OH": {
-   "as_of": "2026-12-05",
+   "as_of": "2026-12-06",
    "margin": 2.38,
    "n_polls": 16,
    "polls": [
@@ -2874,9 +2818,9 @@
    ]
   },
   "2026-senate-SC": {
-   "as_of": "2026-12-05",
-   "margin": -0.97,
-   "n_polls": 9,
+   "as_of": "2026-12-06",
+   "margin": -1.14,
+   "n_polls": 8,
    "polls": [
     {
      "pollster": "Trafalgar Group",
@@ -2890,7 +2834,7 @@
      "margin": -2.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.1617
+     "weight_share": 0.1759
     },
     {
      "pollster": "Rasmussen Reports",
@@ -2904,7 +2848,7 @@
      "margin": -3.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.1494
+     "weight_share": 0.1625
     },
     {
      "pollster": "Resonance Media Services",
@@ -2918,7 +2862,7 @@
      "margin": 1.6,
      "partisan": "",
      "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/11/Resonance-final-SC-Poll-Memo-11-02-2026.pdf",
-     "weight_share": 0.1086
+     "weight_share": 0.1181
     },
     {
      "pollster": "Patinkin Research Strategies",
@@ -2932,7 +2876,7 @@
      "margin": 5.0,
      "partisan": "DEM",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.0944
+     "weight_share": 0.1026
     },
     {
      "pollster": "New York Times/Siena University",
@@ -2946,7 +2890,7 @@
      "margin": 0.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.0967
+     "weight_share": 0.1052
     },
     {
      "pollster": "Targoz Market Research",
@@ -2960,7 +2904,7 @@
      "margin": -1.0,
      "partisan": "",
      "url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/",
-     "weight_share": 0.1036
+     "weight_share": 0.1126
     },
     {
      "pollster": "The Citadel",
@@ -2974,7 +2918,7 @@
      "margin": -4.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.1033
+     "weight_share": 0.1123
     },
     {
      "pollster": "East Carolina University",
@@ -2988,28 +2932,14 @@
      "margin": -4.0,
      "partisan": "",
      "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-finds-graham-leading-andrews-by-four-points",
-     "weight_share": 0.1018
-    },
-    {
-     "pollster": "Impact Research",
-     "sponsors": "",
-     "start_date": "2026-10-15",
-     "end_date": "2026-10-21",
-     "sample_size": 800,
-     "population": "lv",
-     "dem_pct": 45.0,
-     "rep_pct": 44.0,
-     "margin": 1.0,
-     "partisan": "DEM",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.0803
+     "weight_share": 0.1107
     }
    ]
   },
   "2026-senate-TX": {
-   "as_of": "2026-12-05",
-   "margin": 3.66,
-   "n_polls": 18,
+   "as_of": "2026-12-06",
+   "margin": 3.82,
+   "n_polls": 15,
    "polls": [
     {
      "pollster": "Research Co.",
@@ -3023,7 +2953,7 @@
      "margin": 3.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0505
+     "weight_share": 0.0566
     },
     {
      "pollster": "AtlasIntel",
@@ -3037,7 +2967,7 @@
      "margin": 6.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0877
+     "weight_share": 0.0984
     },
     {
      "pollster": "The New York Times/Siena University",
@@ -3051,7 +2981,7 @@
      "margin": 7.0,
      "partisan": "",
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-tx-poll-toplines.html",
-     "weight_share": 0.079
+     "weight_share": 0.0886
     },
     {
      "pollster": "Trafalgar Group",
@@ -3065,7 +2995,7 @@
      "margin": 0.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0747
+     "weight_share": 0.0839
     },
     {
      "pollster": "HarrisX",
@@ -3079,7 +3009,7 @@
      "margin": 6.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0513
+     "weight_share": 0.0575
     },
     {
      "pollster": "Emerson College",
@@ -3093,7 +3023,7 @@
      "margin": 2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0506
+     "weight_share": 0.0568
     },
     {
      "pollster": "Kreate Strategies",
@@ -3107,7 +3037,7 @@
      "margin": 3.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0615
+     "weight_share": 0.069
     },
     {
      "pollster": "YouGov",
@@ -3121,7 +3051,7 @@
      "margin": 4.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0756
+     "weight_share": 0.0848
     },
     {
      "pollster": "Quantus Insights",
@@ -3135,7 +3065,7 @@
      "margin": -1.0,
      "partisan": "",
      "url": "https://quantusinsights.org/polling/f/texas-survey-paxton-up-one-abbott-ahead-by-five",
-     "weight_share": 0.0649
+     "weight_share": 0.0728
     },
     {
      "pollster": "ActiVote",
@@ -3149,7 +3079,7 @@
      "margin": 4.2,
      "partisan": "",
      "url": "https://www.activote.net/polls/2026/tx-u-s-senate/",
-     "weight_share": 0.0372
+     "weight_share": 0.0417
     },
     {
      "pollster": "CNN/SSRS",
@@ -3163,7 +3093,7 @@
      "margin": 6.0,
      "partisan": "",
      "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
-     "weight_share": 0.0537
+     "weight_share": 0.0603
     },
     {
      "pollster": "A2 Insights",
@@ -3177,7 +3107,7 @@
      "margin": 3.0,
      "partisan": "",
      "url": "https://drive.google.com/file/d/1UACnmnM84Dd1hU0l6iqHNgXkyh5oCelO/view",
-     "weight_share": 0.0444
+     "weight_share": 0.0498
     },
     {
      "pollster": "YouGov Blue",
@@ -3191,7 +3121,7 @@
      "margin": 8.0,
      "partisan": "DEM",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0532
+     "weight_share": 0.0597
     },
     {
      "pollster": "Data for Progress",
@@ -3205,7 +3135,7 @@
      "margin": 4.0,
      "partisan": "DEM",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0449
+     "weight_share": 0.0504
     },
     {
      "pollster": "Texas Southern University Barbara Jordan Public Policy Research and Survey Center",
@@ -3219,49 +3149,7 @@
      "margin": 2.0,
      "partisan": "",
      "url": "https://www.jordanresearchcenter.org/publications/tsuoct2026-txelections-statewide2026",
-     "weight_share": 0.062
-    },
-    {
-     "pollster": "YouGov",
-     "sponsors": "N+ Univision",
-     "start_date": "2026-10-13",
-     "end_date": "2026-10-21",
-     "sample_size": 1000,
-     "population": "rv",
-     "dem_pct": 50.0,
-     "rep_pct": 45.0,
-     "margin": 5.0,
-     "partisan": "",
-     "url": "https://www.univision.com/noticias/politica/poll-univision-texas-latinos",
-     "weight_share": 0.0415
-    },
-    {
-     "pollster": "Rasmussen Reports",
-     "sponsors": "",
-     "start_date": "2026-10-20",
-     "end_date": "2026-10-21",
-     "sample_size": 965,
-     "population": "lv",
-     "dem_pct": 45.0,
-     "rep_pct": 45.0,
-     "margin": 0.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.0408
-    },
-    {
-     "pollster": "ActiVote",
-     "sponsors": "",
-     "start_date": "2026-10-17",
-     "end_date": "2026-10-21",
-     "sample_size": 400,
-     "population": "lv",
-     "dem_pct": 51.0,
-     "rep_pct": 49.0,
-     "margin": 2.0,
-     "partisan": "",
-     "url": "https://www.activote.net/polls/2026/tx-u-s-senate/",
-     "weight_share": 0.0263
+     "weight_share": 0.0696
     }
    ]
   }
