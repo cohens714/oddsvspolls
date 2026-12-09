@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T22:31:43+00:00",
+ "generated_at": "2026-12-09T12:14:22+00:00",
  "window_days": 45,
  "half_life_days": 14,
  "races": {
   "2026-gov-AZ": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 6.75,
    "n_polls": 4,
    "polls": [
@@ -67,9 +67,9 @@
    ]
   },
   "2026-gov-CA": {
-   "as_of": "2026-12-08",
-   "margin": 25.25,
-   "n_polls": 3,
+   "as_of": "2026-12-09",
+   "margin": 26.59,
+   "n_polls": 2,
    "polls": [
     {
      "pollster": "ActiVote",
@@ -83,7 +83,7 @@
      "margin": 26.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_California_gubernatorial_election",
-     "weight_share": 0.2918
+     "weight_share": 0.4119
     },
     {
      "pollster": "UC Berkeley Institute of Governmental Studies",
@@ -97,26 +97,12 @@
      "margin": 27.0,
      "partisan": "",
      "url": "https://www.latimes.com/california/story/2026-10-30/becerra-widens-lead-in-governors-race-as-voter-focus-shifts-to-trump-new-poll-shows",
-     "weight_share": 0.4166
-    },
-    {
-     "pollster": "SurveyUSA",
-     "sponsors": "KGTV (San Diego)|The San Diego Union Tribune",
-     "start_date": "2026-10-19",
-     "end_date": "2026-10-24",
-     "sample_size": 799,
-     "population": "lv",
-     "dem_pct": 54.0,
-     "rep_pct": 32.0,
-     "margin": 22.0,
-     "partisan": "",
-     "url": "https://results.surveyusa.com/client/PollReport.aspx?g=b118a915-559d-4669-b870-8a3eae933903",
-     "weight_share": 0.2916
+     "weight_share": 0.5881
     }
    ]
   },
   "2026-gov-FL": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": -3.58,
    "n_polls": 10,
    "polls": [
@@ -263,7 +249,7 @@
    ]
   },
   "2026-gov-GA": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 1.01,
    "n_polls": 3,
    "polls": [
@@ -312,7 +298,7 @@
    ]
   },
   "2026-gov-IL": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 19.62,
    "n_polls": 2,
    "polls": [
@@ -347,7 +333,7 @@
    ]
   },
   "2026-gov-ME": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 9.47,
    "n_polls": 9,
    "polls": [
@@ -480,7 +466,7 @@
    ]
   },
   "2026-gov-MI": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 8.51,
    "n_polls": 12,
    "polls": [
@@ -655,7 +641,7 @@
    ]
   },
   "2026-gov-MN": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 12.48,
    "n_polls": 5,
    "polls": [
@@ -732,7 +718,7 @@
    ]
   },
   "2026-gov-NH": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": -4.42,
    "n_polls": 3,
    "polls": [
@@ -781,7 +767,7 @@
    ]
   },
   "2026-gov-NM": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 7.0,
    "n_polls": 1,
    "polls": [
@@ -802,7 +788,7 @@
    ]
   },
   "2026-gov-NV": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 2.19,
    "n_polls": 2,
    "polls": [
@@ -837,7 +823,7 @@
    ]
   },
   "2026-gov-NY": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 9.9,
    "n_polls": 2,
    "polls": [
@@ -872,9 +858,9 @@
    ]
   },
   "2026-gov-OH": {
-   "as_of": "2026-12-08",
-   "margin": 4.51,
-   "n_polls": 11,
+   "as_of": "2026-12-09",
+   "margin": 4.22,
+   "n_polls": 10,
    "polls": [
     {
      "pollster": "AtlasIntel",
@@ -888,7 +874,7 @@
      "margin": 8.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.1345
+     "weight_share": 0.1417
     },
     {
      "pollster": "Survey 160",
@@ -902,7 +888,7 @@
      "margin": 6.0,
      "partisan": "",
      "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
-     "weight_share": 0.1163
+     "weight_share": 0.1225
     },
     {
      "pollster": "Emerson College",
@@ -916,7 +902,7 @@
      "margin": 0.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.1059
+     "weight_share": 0.1115
     },
     {
      "pollster": "The New York Times/Siena University",
@@ -930,7 +916,7 @@
      "margin": 6.0,
      "partisan": "",
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-oh-poll-toplines.html",
-     "weight_share": 0.093
+     "weight_share": 0.0979
     },
     {
      "pollster": "HarrisX",
@@ -944,7 +930,7 @@
      "margin": -2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.0773
+     "weight_share": 0.0815
     },
     {
      "pollster": "Research Co.",
@@ -958,7 +944,7 @@
      "margin": 6.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.0737
+     "weight_share": 0.0776
     },
     {
      "pollster": "ActiVote",
@@ -972,7 +958,7 @@
      "margin": 2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.0661
+     "weight_share": 0.0696
     },
     {
      "pollster": "InsiderAdvantage",
@@ -986,7 +972,7 @@
      "margin": 3.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.109
+     "weight_share": 0.1148
     },
     {
      "pollster": "YouGov",
@@ -1000,7 +986,7 @@
      "margin": 6.0,
      "partisan": "",
      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_oh_20261026_lv.pdf",
-     "weight_share": 0.1159
+     "weight_share": 0.1221
     },
     {
      "pollster": "Suffolk University",
@@ -1014,26 +1000,12 @@
      "margin": 4.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.0577
-    },
-    {
-     "pollster": "Concord Public Opinion Partners",
-     "sponsors": "Education Reform Now Advocacy",
-     "start_date": "2026-10-22",
-     "end_date": "2026-10-24",
-     "sample_size": 469,
-     "population": "lv",
-     "dem_pct": 49.0,
-     "rep_pct": 39.0,
-     "margin": 10.0,
-     "partisan": "DEM",
-     "url": "https://concordpublicopinionpartners.org/polls/ohio-ge-2026-oct",
-     "weight_share": 0.0506
+     "weight_share": 0.0608
     }
    ]
   },
   "2026-gov-PA": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 25.0,
    "n_polls": 1,
    "polls": [
@@ -1054,7 +1026,7 @@
    ]
   },
   "2026-gov-TX": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": -1.46,
    "n_polls": 13,
    "polls": [
@@ -1243,7 +1215,7 @@
    ]
   },
   "2026-gov-WI": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 5.0,
    "n_polls": 1,
    "polls": [
@@ -1264,7 +1236,7 @@
    ]
   },
   "2026-senate-AK": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 1.99,
    "n_polls": 4,
    "polls": [
@@ -1327,7 +1299,7 @@
    ]
   },
   "2026-senate-GA": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 8.06,
    "n_polls": 2,
    "polls": [
@@ -1362,7 +1334,7 @@
    ]
   },
   "2026-senate-IA": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 0.62,
    "n_polls": 6,
    "polls": [
@@ -1453,7 +1425,7 @@
    ]
   },
   "2026-senate-KS": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 5.1,
    "n_polls": 7,
    "polls": [
@@ -1558,7 +1530,7 @@
    ]
   },
   "2026-senate-ME": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 4.74,
    "n_polls": 10,
    "polls": [
@@ -1705,7 +1677,7 @@
    ]
   },
   "2026-senate-MI": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 5.33,
    "n_polls": 14,
    "polls": [
@@ -1908,7 +1880,7 @@
    ]
   },
   "2026-senate-MN": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 6.15,
    "n_polls": 6,
    "polls": [
@@ -1999,7 +1971,7 @@
    ]
   },
   "2026-senate-NC": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 11.4,
    "n_polls": 4,
    "polls": [
@@ -2062,7 +2034,7 @@
    ]
   },
   "2026-senate-NH": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 9.05,
    "n_polls": 3,
    "polls": [
@@ -2111,9 +2083,9 @@
    ]
   },
   "2026-senate-OH": {
-   "as_of": "2026-12-08",
-   "margin": 2.4,
-   "n_polls": 13,
+   "as_of": "2026-12-09",
+   "margin": 2.33,
+   "n_polls": 12,
    "polls": [
     {
      "pollster": "AtlasIntel",
@@ -2127,7 +2099,7 @@
      "margin": 7.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.1098
+     "weight_share": 0.1145
     },
     {
      "pollster": "Survey 160",
@@ -2141,7 +2113,7 @@
      "margin": 4.0,
      "partisan": "",
      "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
-     "weight_share": 0.0949
+     "weight_share": 0.099
     },
     {
      "pollster": "Trafalgar Group",
@@ -2155,7 +2127,7 @@
      "margin": 2.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.0937
+     "weight_share": 0.0977
     },
     {
      "pollster": "Emerson College",
@@ -2169,7 +2141,7 @@
      "margin": -2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.0864
+     "weight_share": 0.0902
     },
     {
      "pollster": "The New York Times/Siena University",
@@ -2183,7 +2155,7 @@
      "margin": 5.0,
      "partisan": "",
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-oh-poll-toplines.html",
-     "weight_share": 0.0759
+     "weight_share": 0.0792
     },
     {
      "pollster": "HarrisX",
@@ -2197,7 +2169,7 @@
      "margin": 2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.0631
+     "weight_share": 0.0658
     },
     {
      "pollster": "Research Co.",
@@ -2211,7 +2183,7 @@
      "margin": 1.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.0601
+     "weight_share": 0.0627
     },
     {
      "pollster": "Rasmussen Reports",
@@ -2225,7 +2197,7 @@
      "margin": 0.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.0902
+     "weight_share": 0.0941
     },
     {
      "pollster": "ActiVote",
@@ -2239,7 +2211,7 @@
      "margin": 0.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.0539
+     "weight_share": 0.0563
     },
     {
      "pollster": "InsiderAdvantage",
@@ -2253,7 +2225,7 @@
      "margin": 2.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.0889
+     "weight_share": 0.0928
     },
     {
      "pollster": "YouGov",
@@ -2267,7 +2239,7 @@
      "margin": 2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.0946
+     "weight_share": 0.0987
     },
     {
      "pollster": "Suffolk University",
@@ -2281,28 +2253,14 @@
      "margin": 3.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-     "weight_share": 0.0471
-    },
-    {
-     "pollster": "Concord Public Opinion Partners",
-     "sponsors": "Education Reform Now Advocacy",
-     "start_date": "2026-10-22",
-     "end_date": "2026-10-24",
-     "sample_size": 469,
-     "population": "lv",
-     "dem_pct": 46.0,
-     "rep_pct": 42.0,
-     "margin": 4.0,
-     "partisan": "DEM",
-     "url": "https://concordpublicopinionpartners.org/polls/ohio-ge-2026-oct",
-     "weight_share": 0.0413
+     "weight_share": 0.0491
     }
    ]
   },
   "2026-senate-SC": {
-   "as_of": "2026-12-08",
-   "margin": -1.14,
-   "n_polls": 8,
+   "as_of": "2026-12-09",
+   "margin": -0.79,
+   "n_polls": 7,
    "polls": [
     {
      "pollster": "Trafalgar Group",
@@ -2316,7 +2274,7 @@
      "margin": -2.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.1759
+     "weight_share": 0.1978
     },
     {
      "pollster": "Rasmussen Reports",
@@ -2330,7 +2288,7 @@
      "margin": -3.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.1625
+     "weight_share": 0.1827
     },
     {
      "pollster": "Resonance Media Services",
@@ -2344,7 +2302,7 @@
      "margin": 1.6,
      "partisan": "",
      "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/11/Resonance-final-SC-Poll-Memo-11-02-2026.pdf",
-     "weight_share": 0.1181
+     "weight_share": 0.1328
     },
     {
      "pollster": "Patinkin Research Strategies",
@@ -2358,7 +2316,7 @@
      "margin": 5.0,
      "partisan": "DEM",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.1026
+     "weight_share": 0.1154
     },
     {
      "pollster": "New York Times/Siena University",
@@ -2372,7 +2330,7 @@
      "margin": 0.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.1052
+     "weight_share": 0.1183
     },
     {
      "pollster": "Targoz Market Research",
@@ -2386,7 +2344,7 @@
      "margin": -1.0,
      "partisan": "",
      "url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/",
-     "weight_share": 0.1126
+     "weight_share": 0.1267
     },
     {
      "pollster": "The Citadel",
@@ -2400,26 +2358,12 @@
      "margin": -4.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-     "weight_share": 0.1123
-    },
-    {
-     "pollster": "East Carolina University",
-     "sponsors": "",
-     "start_date": "2026-10-19",
-     "end_date": "2026-10-24",
-     "sample_size": 955,
-     "population": "lv",
-     "dem_pct": 47.0,
-     "rep_pct": 51.0,
-     "margin": -4.0,
-     "partisan": "",
-     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-finds-graham-leading-andrews-by-four-points",
-     "weight_share": 0.1107
+     "weight_share": 0.1263
     }
    ]
   },
   "2026-senate-TX": {
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "margin": 3.82,
    "n_polls": 15,
    "polls": [
