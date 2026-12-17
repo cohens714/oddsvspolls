@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:23:31+00:00",
+ "generated_at": "2026-12-17T12:14:28+00:00",
  "window_days": 45,
  "half_life_days": 14,
  "races": {
@@ -46,7 +46,7 @@
    ]
   },
   "2026-gov-FL": {
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "margin": -4.0,
    "n_polls": 1,
    "polls": [
@@ -67,7 +67,7 @@
    ]
   },
   "2026-gov-GA": {
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "margin": 0.37,
    "n_polls": 2,
    "polls": [
@@ -102,7 +102,7 @@
    ]
   },
   "2026-gov-IL": {
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "margin": 21.0,
    "n_polls": 1,
    "polls": [
@@ -333,7 +333,7 @@
    ]
   },
   "2026-gov-NM": {
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "margin": 7.0,
    "n_polls": 1,
    "polls": [
@@ -508,9 +508,9 @@
    ]
   },
   "2026-gov-TX": {
-   "as_of": "2026-12-16",
-   "margin": -0.76,
-   "n_polls": 5,
+   "as_of": "2026-12-17",
+   "margin": -2.0,
+   "n_polls": 1,
    "polls": [
     {
      "pollster": "Research Co.",
@@ -524,63 +524,7 @@
      "margin": -2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.1582
-    },
-    {
-     "pollster": "AtlasIntel",
-     "sponsors": "",
-     "start_date": "2026-10-28",
-     "end_date": "2026-11-01",
-     "sample_size": 1678,
-     "population": "lv",
-     "dem_pct": 49.0,
-     "rep_pct": 48.0,
-     "margin": 1.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.2749
-    },
-    {
-     "pollster": "The New York Times/Siena University",
-     "sponsors": "",
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-01",
-     "sample_size": 1215,
-     "population": "lv",
-     "dem_pct": 48.0,
-     "rep_pct": 47.0,
-     "margin": 1.0,
-     "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-tx-poll-toplines.html",
-     "weight_share": 0.2474
-    },
-    {
-     "pollster": "HarrisX",
-     "sponsors": "",
-     "start_date": "2026-10-30",
-     "end_date": "2026-11-01",
-     "sample_size": 512,
-     "population": "lv",
-     "dem_pct": 46.0,
-     "rep_pct": 51.0,
-     "margin": -5.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.1606
-    },
-    {
-     "pollster": "Emerson College",
-     "sponsors": "",
-     "start_date": "2026-10-31",
-     "end_date": "2026-11-01",
-     "sample_size": 500,
-     "population": "lv",
-     "dem_pct": 49.0,
-     "rep_pct": 50.0,
-     "margin": -1.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
-     "weight_share": 0.1587
+     "weight_share": 1.0
     }
    ]
   },
@@ -641,7 +585,7 @@
    ]
   },
   "2026-senate-GA": {
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "margin": 8.06,
    "n_polls": 2,
    "polls": [
@@ -760,9 +704,9 @@
    ]
   },
   "2026-senate-ME": {
-   "as_of": "2026-12-16",
-   "margin": 4.2,
-   "n_polls": 5,
+   "as_of": "2026-12-17",
+   "margin": 3.0,
+   "n_polls": 1,
    "polls": [
     {
      "pollster": "Rasmussen Reports",
@@ -776,70 +720,14 @@
      "margin": 3.0,
      "partisan": "REP",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Maine",
-     "weight_share": 0.2095
-    },
-    {
-     "pollster": "Survey 160",
-     "sponsors": "",
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-01",
-     "sample_size": 1322,
-     "population": "lv",
-     "dem_pct": 50.0,
-     "rep_pct": 46.0,
-     "margin": 4.0,
-     "partisan": "",
-     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
-     "weight_share": 0.2422
-    },
-    {
-     "pollster": "AtlasIntel",
-     "sponsors": "",
-     "start_date": "2026-10-28",
-     "end_date": "2026-11-01",
-     "sample_size": 967,
-     "population": "lv",
-     "dem_pct": 53.0,
-     "rep_pct": 44.0,
-     "margin": 9.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Maine",
-     "weight_share": 0.2071
-    },
-    {
-     "pollster": "The New York Times/Siena University",
-     "sponsors": "",
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-01",
-     "sample_size": 714,
-     "population": "lv",
-     "dem_pct": 51.0,
-     "rep_pct": 45.0,
-     "margin": 6.0,
-     "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-me-poll-toplines.html",
-     "weight_share": 0.178
-    },
-    {
-     "pollster": "Emerson College",
-     "sponsors": "",
-     "start_date": "2026-10-31",
-     "end_date": "2026-11-01",
-     "sample_size": 600,
-     "population": "lv",
-     "dem_pct": 49.0,
-     "rep_pct": 51.0,
-     "margin": -2.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Maine",
-     "weight_share": 0.1632
+     "weight_share": 1.0
     }
    ]
   },
   "2026-senate-MI": {
-   "as_of": "2026-12-16",
-   "margin": 5.39,
-   "n_polls": 8,
+   "as_of": "2026-12-17",
+   "margin": 2.0,
+   "n_polls": 1,
    "polls": [
     {
      "pollster": "John Zogby Strategies",
@@ -853,105 +741,7 @@
      "margin": 2.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
-     "weight_share": 0.147
-    },
-    {
-     "pollster": "AtlasIntel",
-     "sponsors": "",
-     "start_date": "2026-10-28",
-     "end_date": "2026-11-01",
-     "sample_size": 1316,
-     "population": "lv",
-     "dem_pct": 54.0,
-     "rep_pct": 46.0,
-     "margin": 8.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
-     "weight_share": 0.1604
-    },
-    {
-     "pollster": "Trafalgar Group",
-     "sponsors": "",
-     "start_date": "2026-10-31",
-     "end_date": "2026-11-01",
-     "sample_size": 1087,
-     "population": "lv",
-     "dem_pct": 47.0,
-     "rep_pct": 46.0,
-     "margin": 1.0,
-     "partisan": "REP",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
-     "weight_share": 0.1458
-    },
-    {
-     "pollster": "The New York Times/Siena University",
-     "sponsors": "",
-     "start_date": "2026-10-23",
-     "end_date": "2026-11-01",
-     "sample_size": 1011,
-     "population": "lv",
-     "dem_pct": 53.0,
-     "rep_pct": 42.0,
-     "margin": 11.0,
-     "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-mi-poll-toplines.html",
-     "weight_share": 0.1406
-    },
-    {
-     "pollster": "HarrisX",
-     "sponsors": "",
-     "start_date": "2026-10-30",
-     "end_date": "2026-11-01",
-     "sample_size": 663,
-     "population": "lv",
-     "dem_pct": 48.0,
-     "rep_pct": 45.0,
-     "margin": 3.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
-     "weight_share": 0.1138
-    },
-    {
-     "pollster": "Concord Public Opinion Partners",
-     "sponsors": "",
-     "start_date": "2026-10-31",
-     "end_date": "2026-11-01",
-     "sample_size": 510,
-     "population": "lv",
-     "dem_pct": 51.0,
-     "rep_pct": 41.0,
-     "margin": 10.0,
-     "partisan": "DEM",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
-     "weight_share": 0.0998
-    },
-    {
-     "pollster": "Emerson College",
-     "sponsors": "",
-     "start_date": "2026-10-31",
-     "end_date": "2026-11-01",
-     "sample_size": 500,
-     "population": "lv",
-     "dem_pct": 51.0,
-     "rep_pct": 45.0,
-     "margin": 6.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
-     "weight_share": 0.0989
-    },
-    {
-     "pollster": "Research Co.",
-     "sponsors": "",
-     "start_date": "2026-10-30",
-     "end_date": "2026-11-01",
-     "sample_size": 450,
-     "population": "lv",
-     "dem_pct": 48.0,
-     "rep_pct": 46.0,
-     "margin": 2.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
-     "weight_share": 0.0938
+     "weight_share": 1.0
     }
    ]
   },
@@ -1173,9 +963,9 @@
    ]
   },
   "2026-senate-TX": {
-   "as_of": "2026-12-16",
-   "margin": 4.16,
-   "n_polls": 6,
+   "as_of": "2026-12-17",
+   "margin": 3.0,
+   "n_polls": 1,
    "polls": [
     {
      "pollster": "Research Co.",
@@ -1189,77 +979,7 @@
      "margin": 3.0,
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.1282
-    },
-    {
-     "pollster": "AtlasIntel",
-     "sponsors": "",
-     "start_date": "2026-10-28",
-     "end_date": "2026-11-01",
-     "sample_size": 1678,
-     "population": "lv",
-     "dem_pct": 51.0,
-     "rep_pct": 45.0,
-     "margin": 6.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.2228
-    },
-    {
-     "pollster": "The New York Times/Siena University",
-     "sponsors": "",
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-01",
-     "sample_size": 1215,
-     "population": "lv",
-     "dem_pct": 50.0,
-     "rep_pct": 43.0,
-     "margin": 7.0,
-     "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-tx-poll-toplines.html",
-     "weight_share": 0.2005
-    },
-    {
-     "pollster": "Trafalgar Group",
-     "sponsors": "",
-     "start_date": "2026-10-31",
-     "end_date": "2026-11-01",
-     "sample_size": 1089,
-     "population": "lv",
-     "dem_pct": 48.0,
-     "rep_pct": 48.0,
-     "margin": 0.0,
-     "partisan": "REP",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.1898
-    },
-    {
-     "pollster": "HarrisX",
-     "sponsors": "",
-     "start_date": "2026-10-30",
-     "end_date": "2026-11-01",
-     "sample_size": 512,
-     "population": "lv",
-     "dem_pct": 50.0,
-     "rep_pct": 44.0,
-     "margin": 6.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.1301
-    },
-    {
-     "pollster": "Emerson College",
-     "sponsors": "",
-     "start_date": "2026-10-31",
-     "end_date": "2026-11-01",
-     "sample_size": 500,
-     "population": "lv",
-     "dem_pct": 50.0,
-     "rep_pct": 48.0,
-     "margin": 2.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-     "weight_share": 0.1286
+     "weight_share": 1.0
     }
    ]
   }
