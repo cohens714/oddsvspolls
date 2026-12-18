@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:14:26+00:00",
+ "generated_at": "2026-12-18T12:14:11+00:00",
  "window_days": 45,
  "half_life_days": 14,
  "races": {
@@ -78,11 +78,11 @@
      "end_date": "2026-11-02",
      "sample_size": 2500,
      "population": "lv",
-     "dem_pct": 49.03,
+     "dem_pct": 49.0,
      "rep_pct": 49.0,
-     "margin": 0.03,
-     "partisan": "",
-     "url": "https://jamesmagazinega.com/2026/11/02/48131/",
+     "margin": 0.0,
+     "partisan": "REP",
+     "url": "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election",
      "weight_share": 0.6461
     },
     {
@@ -132,14 +132,14 @@
      "sponsors": "",
      "start_date": "2026-10-27",
      "end_date": "2026-11-01",
-     "sample_size": 1322,
+     "sample_size": 1323,
      "population": "lv",
      "dem_pct": 53.0,
      "rep_pct": 41.0,
      "margin": 12.0,
      "partisan": "",
-     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
-     "weight_share": 0.3064
+     "url": "https://en.wikipedia.org/wiki/2026_Maine_gubernatorial_election",
+     "weight_share": 0.3065
     },
     {
      "pollster": "AtlasIntel",
@@ -156,7 +156,7 @@
      "weight_share": 0.262
     },
     {
-     "pollster": "The New York Times/Siena University",
+     "pollster": "New York Times/Siena University",
      "sponsors": "",
      "start_date": "2026-10-27",
      "end_date": "2026-11-01",
@@ -166,8 +166,8 @@
      "rep_pct": 37.0,
      "margin": 12.0,
      "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-me-poll-toplines.html",
-     "weight_share": 0.2252
+     "url": "https://en.wikipedia.org/wiki/2026_Maine_gubernatorial_election",
+     "weight_share": 0.2251
     },
     {
      "pollster": "Emerson College",
@@ -205,7 +205,7 @@
      "weight_share": 0.2268
     },
     {
-     "pollster": "The New York Times/Siena University",
+     "pollster": "New York Times/Siena University",
      "sponsors": "",
      "start_date": "2026-10-23",
      "end_date": "2026-11-01",
@@ -215,7 +215,7 @@
      "rep_pct": 39.0,
      "margin": 13.0,
      "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-mi-poll-toplines.html",
+     "url": "https://en.wikipedia.org/wiki/2026_Michigan_gubernatorial_election",
      "weight_share": 0.1988
     },
     {
@@ -273,41 +273,6 @@
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_Michigan_gubernatorial_election",
      "weight_share": 0.1326
-    }
-   ]
-  },
-  "2026-gov-MN": {
-   "as_of": "2026-12-16",
-   "margin": 11.73,
-   "n_polls": 2,
-   "polls": [
-    {
-     "pollster": "Survey 160",
-     "sponsors": "",
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-01",
-     "sample_size": 1365,
-     "population": "lv",
-     "dem_pct": 53.0,
-     "rep_pct": 42.0,
-     "margin": 11.0,
-     "partisan": "",
-     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
-     "weight_share": 0.6353
-    },
-    {
-     "pollster": "Research Co.",
-     "sponsors": "",
-     "start_date": "2026-10-30",
-     "end_date": "2026-11-01",
-     "sample_size": 450,
-     "population": "lv",
-     "dem_pct": 53.0,
-     "rep_pct": 40.0,
-     "margin": 13.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election",
-     "weight_share": 0.3647
     }
    ]
   },
@@ -392,97 +357,6 @@
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_New_York_gubernatorial_election",
      "weight_share": 1.0
-    }
-   ]
-  },
-  "2026-gov-OH": {
-   "as_of": "2026-12-16",
-   "margin": 4.36,
-   "n_polls": 6,
-   "polls": [
-    {
-     "pollster": "AtlasIntel",
-     "sponsors": "",
-     "start_date": "2026-10-28",
-     "end_date": "2026-11-01",
-     "sample_size": 1801,
-     "population": "lv",
-     "dem_pct": 52.0,
-     "rep_pct": 44.0,
-     "margin": 8.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.2239
-    },
-    {
-     "pollster": "Survey 160",
-     "sponsors": "",
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-01",
-     "sample_size": 1122,
-     "population": "lv",
-     "dem_pct": 50.0,
-     "rep_pct": 44.0,
-     "margin": 6.0,
-     "partisan": "",
-     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
-     "weight_share": 0.1936
-    },
-    {
-     "pollster": "Emerson College",
-     "sponsors": "",
-     "start_date": "2026-10-31",
-     "end_date": "2026-11-01",
-     "sample_size": 930,
-     "population": "lv",
-     "dem_pct": 48.0,
-     "rep_pct": 48.0,
-     "margin": 0.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.1763
-    },
-    {
-     "pollster": "The New York Times/Siena University",
-     "sponsors": "",
-     "start_date": "2026-10-26",
-     "end_date": "2026-11-01",
-     "sample_size": 717,
-     "population": "lv",
-     "dem_pct": 49.0,
-     "rep_pct": 43.0,
-     "margin": 6.0,
-     "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-oh-poll-toplines.html",
-     "weight_share": 0.1548
-    },
-    {
-     "pollster": "HarrisX",
-     "sponsors": "",
-     "start_date": "2026-10-30",
-     "end_date": "2026-11-01",
-     "sample_size": 496,
-     "population": "lv",
-     "dem_pct": 45.0,
-     "rep_pct": 47.0,
-     "margin": -2.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.1287
-    },
-    {
-     "pollster": "Research Co.",
-     "sponsors": "",
-     "start_date": "2026-10-30",
-     "end_date": "2026-11-01",
-     "sample_size": 450,
-     "population": "lv",
-     "dem_pct": 48.0,
-     "rep_pct": 42.0,
-     "margin": 6.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
-     "weight_share": 0.1226
     }
    ]
   },
@@ -599,8 +473,8 @@
      "dem_pct": 53.0,
      "rep_pct": 46.0,
      "margin": 7.0,
-     "partisan": "",
-     "url": "https://jamesmagazinega.com/2026/11/02/48131/",
+     "partisan": "REP",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Georgia",
      "weight_share": 0.6461
     },
     {
@@ -639,7 +513,7 @@
      "weight_share": 0.568
     },
     {
-     "pollster": "The New York Times/Siena University",
+     "pollster": "New York Times/Siena University",
      "sponsors": "",
      "start_date": "2026-10-26",
      "end_date": "2026-11-01",
@@ -649,57 +523,8 @@
      "rep_pct": 47.0,
      "margin": 1.0,
      "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ia-poll-toplines.html",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
      "weight_share": 0.432
-    }
-   ]
-  },
-  "2026-senate-KS": {
-   "as_of": "2026-12-16",
-   "margin": 6.47,
-   "n_polls": 3,
-   "polls": [
-    {
-     "pollster": "AtlasIntel",
-     "sponsors": "",
-     "start_date": "2026-10-28",
-     "end_date": "2026-11-01",
-     "sample_size": 2038,
-     "population": "lv",
-     "dem_pct": 52.0,
-     "rep_pct": 45.0,
-     "margin": 7.0,
-     "partisan": "",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas",
-     "weight_share": 0.3767
-    },
-    {
-     "pollster": "Survey 160",
-     "sponsors": "",
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-01",
-     "sample_size": 1365,
-     "population": "lv",
-     "dem_pct": 50.0,
-     "rep_pct": 43.0,
-     "margin": 7.0,
-     "partisan": "",
-     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
-     "weight_share": 0.3594
-    },
-    {
-     "pollster": "The New York Times/Siena University",
-     "sponsors": "",
-     "start_date": "2026-10-27",
-     "end_date": "2026-11-01",
-     "sample_size": 736,
-     "population": "lv",
-     "dem_pct": 49.0,
-     "rep_pct": 44.0,
-     "margin": 5.0,
-     "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ks-poll-toplines.html",
-     "weight_share": 0.2639
     }
    ]
   },
@@ -761,7 +586,7 @@
      "rep_pct": 46.0,
      "margin": 2.0,
      "partisan": "",
-     "url": "https://pollstergraph.com/poll/exclusive-atlas-us-mn-20261101-senate",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota",
      "weight_share": 0.3997
     },
     {
@@ -791,27 +616,6 @@
      "partisan": "",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota",
      "weight_share": 0.2189
-    }
-   ]
-  },
-  "2026-senate-NC": {
-   "as_of": "2026-12-16",
-   "margin": 14.9,
-   "n_polls": 1,
-   "polls": [
-    {
-     "pollster": "AtlasIntel",
-     "sponsors": "",
-     "start_date": "2026-10-28",
-     "end_date": "2026-11-01",
-     "sample_size": 1459,
-     "population": "lv",
-     "dem_pct": 56.4,
-     "rep_pct": 41.5,
-     "margin": 14.9,
-     "partisan": "",
-     "url": "https://pollstergraph.com/poll/exclusive-atlas-us-nc-20261101-senate",
-     "weight_share": 1.0
     }
    ]
   },
@@ -862,11 +666,11 @@
      "end_date": "2026-11-01",
      "sample_size": 1122,
      "population": "lv",
-     "dem_pct": 49.0,
-     "rep_pct": 45.0,
+     "dem_pct": 50.0,
+     "rep_pct": 46.0,
      "margin": 4.0,
      "partisan": "",
-     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
      "weight_share": 0.1626
     },
     {
@@ -898,7 +702,7 @@
      "weight_share": 0.148
     },
     {
-     "pollster": "The New York Times/Siena University",
+     "pollster": "New York Times/Siena University",
      "sponsors": "",
      "start_date": "2026-10-26",
      "end_date": "2026-11-01",
@@ -908,7 +712,7 @@
      "rep_pct": 44.0,
      "margin": 5.0,
      "partisan": "",
-     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-oh-poll-toplines.html",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
      "weight_share": 0.13
     },
     {
@@ -984,5 +788,10 @@
    ]
   }
  },
- "left_out": []
+ "left_out": [
+  "2026-gov-MN",
+  "2026-gov-OH",
+  "2026-senate-KS",
+  "2026-senate-NC"
+ ]
 }
